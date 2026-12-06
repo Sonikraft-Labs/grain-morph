@@ -7,3 +7,5 @@ Note: To get the full experience you will need a [Google Flow Music Account](htt
 <img width="2180" height="1896" alt="image" src="https://github.com/user-attachments/assets/451a302b-cc06-44fc-81ea-edfcb30d3f5a" />
 
 [**Try Grain Morph Now!**](https://grain-morph.netlify.app)
+
+[**PLUGIN MANUAL**](https://github.com/Sonikraft-Labs/grain-morph/blob/main/PLUGIN%20MANUAL.md)
