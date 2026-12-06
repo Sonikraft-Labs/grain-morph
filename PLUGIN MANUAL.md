@@ -32,6 +32,10 @@ To change the Grain Density, use the Grain Density slider **(Blue Slider)** at t
 ### Changing the Thermal Drift
 To change the Thermal Drift, use the Thermal Drift slider **(Yellow Slider)** at the bottom of the XY Pad, this changes how far away the sounds are that are played from the source.
 
+### Automating the Granular Mix
+To automate the granular mix, just hit the **automate** button
+To change the number of seconds between each randomisation please enter the number of seconds you desire into the area that says **Every 3 S**
+
 ### Recording and Saving a WAV File
 To Record a WAV File, simply hit the **record** button and it should **start** recording to a WAV File.
 To Stop recording the WAV File, hit **record** again and it will **stop** the recording and allow you to save the WAV file to your documents or downloads folder or wherever you want to save it.

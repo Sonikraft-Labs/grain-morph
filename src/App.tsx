@@ -379,7 +379,7 @@ export default function Component() {
           </nav>
 
           <a
-            href="https://www.flowmusic.app/space/d812f02e-65f9-4116-9782-a3b7021591c8"
+            href="https://www.flowmusic.app/space/584283ca-01a5-4221-a880-661c2320f56a"
             target="_blank"
             rel="noopener noreferrer"
             className="px-4 py-2 rounded-full bg-zinc-100 text-zinc-950 text-xs font-semibold tracking-wide hover:bg-cyan-300 transition-colors cursor-pointer"
