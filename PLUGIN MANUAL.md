@@ -1,0 +1,39 @@
+# PLUGIN MANUAL FOR GRAIN MORPH WEB APP
+## All the following documentation provides step by step instructions for use
+
+### Getting Set Up
+To begin you will need to create a [Google Flow Music Account](https://www.flowmusic.app/). 
+You will also need to sign in to your Google Flow Music Account.
+
+### Next Steps
+When everything is set up you should go to [Grain Morph](https://grain-morph.netlify.app/)
+
+You will be greeted with a page like this:
+![Grain Morph Landing Page](image.png)
+
+Click **"Launch App"**
+
+you should then see a page like this:
+![Grain Morph](image-1.png)
+
+### Changing the Sounds
+You should see 2 sound prompt boxes, these are buffer A and buffer B, just type a new prompt of what sound you wish to blend with the other sound. for example Prompt A: "a crackling fire place in a wooden cabin" mixed with prompt B which is: "glass harmonica playing a minor chord".
+
+Next, click **"Mix"**
+
+The intelligent sound generation module will generate your chosen sounds and will blend them together ready for use with the XY Pad below.
+
+### Using The XY Pad
+To change the sound you are outputting simply click and drag the small circle around the XY Pad to get different effects.
+
+### Changing the Grain Density
+To change the Grain Density, use the Grain Density slider **(Blue Slider)** at the bottom of the XY Pad, this changes how your thick or thin a sound plays.
+
+### Changing the Thermal Drift
+To change the Thermal Drift, use the Thermal Drift slider **(Yellow Slider)** at the bottom of the XY Pad, this changes how far away the sounds are that are played from the source.
+
+### Recording and Saving a WAV File
+To Record a WAV File, simply hit the **record** button and it should **start** recording to a WAV File.
+To Stop recording the WAV File, hit **record** again and it will **stop** the recording and allow you to save the WAV file to your documents or downloads folder or wherever you want to save it.
+
+
