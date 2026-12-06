@@ -1,5 +1,6 @@
 # Grain Morph
 ## A Granular Instrument with XY Pad and Recording Controls
+Note: To get the full experience you will need a [Google Flow Nusic Account](https://www.flowmusic.app/) and will need to be signed in.
 
 <img width="2227" height="1928" alt="image" src="https://github.com/user-attachments/assets/2877b41f-b8bc-4a25-86a1-78bece3f6f69" />
 
