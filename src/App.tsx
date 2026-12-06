@@ -670,6 +670,7 @@ export default function Component() {
         <footer className="w-full pt-4 pb-6 border-t border-zinc-800/60 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-zinc-500">
           <span>Grain Morph — Dual-Prompt XY Texture Morpher</span>
           <span>Web Audio Engine • Real-Time Interpolation</span>
+          <span>Made with ❤️ By The Sonikraft Labs Team</span>
         </footer>
       </div>
     </div>
