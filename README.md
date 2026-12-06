@@ -5,4 +5,4 @@
 
 <img width="2180" height="1896" alt="image" src="https://github.com/user-attachments/assets/451a302b-cc06-44fc-81ea-edfcb30d3f5a" />
 
-[Try Grain Morph Now!](https://grain-morph.netlify.app)
+[**Try Grain Morph Now!**](https://grain-morph.netlify.app)
