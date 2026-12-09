@@ -26,11 +26,7 @@ The intelligent sound generation module will generate your chosen sounds and wil
 ### Using The XY Pad
 To change the sound you are outputting simply click and drag the small circle around the XY Pad to get different effects.
 
-### Changing the Grain Density
-To change the Grain Density, use the Grain Density slider **`(Blue Slider)`** at the bottom of the XY Pad, this changes how your thick or thin a sound plays.
 
-### Changing the Thermal Drift
-To change the Thermal Drift, use the Thermal Drift slider **`(Yellow Slider)`** at the bottom of the XY Pad, this changes how far away the sounds are that are played from the source.
 
 ### Automating the Granular Mix
 To automate the granular mix, just hit the **`automate`** button
@@ -39,14 +35,36 @@ To change the number of seconds between each randomisation please enter the numb
 ### Freeze Control
 Freeze locks the grain playhead onto your exact Y-axis slice with zero position jitter so you can sustain a steady harmonic drone from either buffer.
 
+## Grain & Space Tab
+
+### Changing the Grain Density
+To change the Grain Density, use the Grain Density slider **`(Blue Slider)`** at the bottom of the XY Pad, this changes how your thick or thin a sound plays.
+
+### Changing the Thermal Drift
+To change the Thermal Drift, use the Thermal Drift slider **`(Yellow Slider)`** at the bottom of the XY Pad, this changes how far away the sounds are that are played from the source.
+
 ### Reverse Grain Slider
 Reverse Grain sets the probability **`(0–100%)`** that each spawned grain plays backward from a pre-reversed copy of the audio for tape-reversed swells.
 
-### Pitch Quantize
-Pitch Quantize snaps Thermal Drift's random pitch scatter onto musical intervals **`(Minor, Pentatonic, or Fifths)`** instead of free chromatic detuning.
-
 ### Shimmer Reverb
 Shimmer Reverb feeds a stereo convolution tail with high-shelf air and octave-up shimmer grains to melt transitions together.
+
+## Filter & LFO Tab
+
+### State Variable Filter
+The state variable filter module has several settings, first of all there is the mode which can be set to `OFF`, `HP` or `LP`.
+Next there is the `cut-off` and `resonance` sliders, use this to control the cut-off and resonance of the filter.
+
+### LFO Modulator
+The LFO Modulator module also has several settings, first of all there is the mode which can be set to `OFF`, `Morph X`, `Density`, `Drift` and `Cutoff`
+
+## Pitch & MIDI Tab
+
+### Midi / QWERTY Pitch Tracking
+MIDI / QWERTY Pitch Tracking (`hardware MIDI`, `Z–M/ Q–I keys`, or the `C4–C5 key strip`) with Pitch Quantize scale locks.
+
+### Pitch Quantize
+Pitch Quantize snaps Thermal Drift's random pitch scatter onto musical intervals **`(Minor, Pentatonic, or Fifths)`** instead of free chromatic detuning.
 
 ### Recording and Saving a WAV File
 To Record a WAV File, simply hit the **`record`** button and it should **`start`** recording to a WAV File.
