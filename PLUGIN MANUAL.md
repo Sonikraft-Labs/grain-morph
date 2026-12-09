@@ -34,16 +34,28 @@ To change the Thermal Drift, use the Thermal Drift slider **`(Yellow Slider)`** 
 
 ### Automating the Granular Mix
 To automate the granular mix, just hit the **`automate`** button
-To change the number of seconds between each randomisation please enter the number of seconds you desire into the area that says **Every 3 S**
+To change the number of seconds between each randomisation please enter the number of seconds you desire into the area that says **Every 3 S**.
+
+### Freeze Control
+Freeze locks the grain playhead onto your exact Y-axis slice with zero position jitter so you can sustain a steady harmonic drone from either buffer.
+
+### Reverse Grain Slider
+Reverse Grain sets the probability **`(0–100%)`** that each spawned grain plays backward from a pre-reversed copy of the audio for tape-reversed swells.
+
+### Pitch Quantize
+Pitch Quantize snaps Thermal Drift's random pitch scatter onto musical intervals **`(Minor, Pentatonic, or Fifths)`** instead of free chromatic detuning.
+
+### Shimmer Reverb
+Shimmer Reverb feeds a stereo convolution tail with high-shelf air and octave-up shimmer grains to melt transitions together.
 
 ### Recording and Saving a WAV File
 To Record a WAV File, simply hit the **`record`** button and it should **`start`** recording to a WAV File.
 To Stop recording the WAV File, hit **`record`** again and it will **`stop`** the recording and allow you to save the WAV file to your documents or downloads folder or wherever you want to save it.
 
 ### Status Colours
-When Grain Morph is ready for you to create your first blend of sounds, it will show a **Yellow** **`On Standby`** text
-When Grain Morph is processing the sounds you want to create, it will show a **blue** **`Synthesising Sound`** text
-When Grain Morph has finished processing these sounds, it will show a **green** **`Ready`** text
+When Grain Morph is ready for you to create your first blend of sounds, it will show a **Yellow** **`On Standby`** text.
+When Grain Morph is processing the sounds you want to create, it will show a **blue** **`Synthesising Sound`** text.
+When Grain Morph has finished processing these sounds, it will show a **green** **`Ready`** text.
 
 ### Colour Schemes - Dark, Obsidian and Light Modes
 The toggle in the top header allows you to switch colour schemes from Dark Mode to Obsidian Mode to Light Mode, it is a 3-way toggle.
