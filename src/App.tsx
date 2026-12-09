@@ -1,5 +1,5 @@
 import React, { useState, useEffect, useRef, useCallback } from "react";
-import { Play, Pause, Sliders, Waves, Zap, Volume2, VolumeX, RefreshCw } from "lucide-react";
+import { Play, Pause, Sliders, Waves, Zap, Volume2, VolumeX, RefreshCw, Music, Disc, Radio } from "lucide-react";
 
 interface GrainParticle {
   x: number;
@@ -336,8 +336,8 @@ export default function Component() {
   return (
     <div className="min-h-screen w-full flex flex-col items-center justify-center bg-zinc-950 text-zinc-100 selection:bg-cyan-500/30 selection:text-cyan-100">
       <div className="fixed inset-0 pointer-events-none overflow-hidden">
-        <div className="absolute -top-48 left-1/3 w-[680px] h-[380px] rounded-full bg-cyan-500/10 blur-[130px]" />
-        <div className="absolute -top-36 right-1/4 w-[520px] h-[340px] rounded-full bg-violet-500/10 blur-[130px]" />
+        <div className="absolute -top-48 left-1/3 w-170 h-95 rounded-full bg-cyan-500/10 blur-[130px]" />
+        <div className="absolute -top-36 right-1/4 w-130 h-85 rounded-full bg-violet-500/10 blur-[130px]" />
       </div>
 
       <div className="relative z-10 w-full max-w-6xl mx-auto px-6 py-6 flex flex-col gap-20">
@@ -379,7 +379,7 @@ export default function Component() {
           </nav>
 
           <a
-            href="https://www.flowmusic.app/space/7f43b966-84b0-4578-a09d-49529ea2e863"
+            href="https://www.flowmusic.app/space/d812f02e-65f9-4116-9782-a3b7021591c8"
             target="_blank"
             rel="noopener noreferrer"
             className="px-4 py-2 rounded-full bg-zinc-100 text-zinc-950 text-xs font-semibold tracking-wide hover:bg-cyan-300 transition-colors cursor-pointer"
@@ -639,10 +639,99 @@ export default function Component() {
           </div>
         </section>
 
+        {/* Engine Controls */}
+        <section className="flex flex-col gap-8">
+          <div className="flex flex-col gap-2 max-w-xl">
+            <span className="text-xs font-semibold uppercase tracking-widest text-cyan-400">
+              Engine Controls
+            </span>
+            <h2 className="text-2xl sm:text-3xl font-semibold tracking-tight text-zinc-100">
+              Sculpt every grain with studio precision.
+            </h2>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
+            <div className="rounded-2xl bg-zinc-900/60 border border-zinc-800/90 p-6 flex flex-col gap-3">
+              <div className="flex items-center gap-3">
+                <div className="w-9 h-9 rounded-xl bg-zinc-950 border border-zinc-800 flex items-center justify-center text-cyan-400">
+                  <Pause className="w-4 h-4" />
+                </div>
+                <h3 className="text-lg font-medium text-zinc-100">Freeze</h3>
+              </div>
+              <p className="text-sm text-zinc-400 leading-relaxed">
+                Locks the grain playhead onto your exact Y-axis slice with zero position jitter so you can sustain a steady harmonic drone from either buffer.
+              </p>
+            </div>
+
+            <div className="rounded-2xl bg-zinc-900/60 border border-zinc-800/90 p-6 flex flex-col gap-3">
+              <div className="flex items-center gap-3">
+                <div className="w-9 h-9 rounded-xl bg-zinc-950 border border-zinc-800 flex items-center justify-center text-violet-400">
+                  <RefreshCw className="w-4 h-4" />
+                </div>
+                <h3 className="text-lg font-medium text-zinc-100">Reverse Grain</h3>
+              </div>
+              <p className="text-sm text-zinc-400 leading-relaxed">
+                Sets the probability (0–100%) that each spawned grain plays backward from a pre-reversed copy of the audio for tape-reversed swells.
+              </p>
+            </div>
+
+            <div className="rounded-2xl bg-zinc-900/60 border border-zinc-800/90 p-6 flex flex-col gap-3">
+              <div className="flex items-center gap-3">
+                <div className="w-9 h-9 rounded-xl bg-zinc-950 border border-zinc-800 flex items-center justify-center text-cyan-400">
+                  <Music className="w-4 h-4" />
+                </div>
+                <h3 className="text-lg font-medium text-zinc-100">Pitch Quantize</h3>
+              </div>
+              <p className="text-sm text-zinc-400 leading-relaxed">
+                Snaps Thermal Drift&apos;s random pitch scatter onto musical intervals (Minor, Pentatonic, or Fifths) instead of free chromatic detuning.
+              </p>
+            </div>
+
+            <div className="rounded-2xl bg-zinc-900/60 border border-zinc-800/90 p-6 flex flex-col gap-3">
+              <div className="flex items-center gap-3">
+                <div className="w-9 h-9 rounded-xl bg-zinc-950 border border-zinc-800 flex items-center justify-center text-violet-400">
+                  <Waves className="w-4 h-4" />
+                </div>
+                <h3 className="text-lg font-medium text-zinc-100">Shimmer Reverb</h3>
+              </div>
+              <p className="text-sm text-zinc-400 leading-relaxed">
+                Feeds a stereo convolution tail with high-shelf air and octave-up shimmer grains to melt transitions together.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        {/* Custom Audio & Automation */}
+        <section className="grid grid-cols-1 md:grid-cols-2 gap-5">
+          <div className="rounded-2xl bg-zinc-900/60 border border-zinc-800/90 p-6 flex flex-col gap-3">
+            <div className="flex items-center gap-3">
+              <div className="w-9 h-9 rounded-xl bg-zinc-950 border border-zinc-800 flex items-center justify-center text-cyan-400">
+                <Disc className="w-4 h-4" />
+              </div>
+              <h3 className="text-lg font-medium text-zinc-100">Drag &amp; Drop Audio Files</h3>
+            </div>
+            <p className="text-sm text-zinc-400 leading-relaxed">
+              Bring your own sounds by dragging and dropping local audio files straight into either slot—morph custom stems, field recordings, or one-shots together on the XY pad.
+            </p>
+          </div>
+
+          <div className="rounded-2xl bg-zinc-900/60 border border-zinc-800/90 p-6 flex flex-col gap-3">
+            <div className="flex items-center gap-3">
+              <div className="w-9 h-9 rounded-xl bg-zinc-950 border border-zinc-800 flex items-center justify-center text-violet-400">
+                <Radio className="w-4 h-4" />
+              </div>
+              <h3 className="text-lg font-medium text-zinc-100">Interval Morph Automation</h3>
+            </div>
+            <p className="text-sm text-zinc-400 leading-relaxed">
+              Automate sound morphing across whatever chosen interval you want—run hands-free rhythmic sweeps, slow evolving drifts, or timed A/B transitions while you play or record.
+            </p>
+          </div>
+        </section>
+
         {/* Bottom CTA */}
         <section
           id="specs"
-          className="rounded-2xl bg-gradient-to-br from-zinc-900 via-zinc-900 to-violet-950/30 border border-zinc-800 p-8 sm:p-10 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-8"
+          className="rounded-2xl bg-linear-to-br from-zinc-900 via-zinc-900 to-violet-950/30 border border-zinc-800 p-8 sm:p-10 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-8"
         >
           <div className="flex flex-col gap-3 max-w-xl">
             <h2 className="text-2xl sm:text-3xl font-semibold tracking-tight text-zinc-50">
@@ -669,7 +758,6 @@ export default function Component() {
         {/* Minimal Footer */}
         <footer className="w-full pt-4 pb-6 border-t border-zinc-800/60 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-zinc-500">
           <span>Grain Morph — Dual-Prompt XY Texture Morpher</span>
-          <span>Web Audio Engine • Real-Time Interpolation</span>
           <span>Made with ❤️ By The Sonikraft Labs Team</span>
         </footer>
       </div>
